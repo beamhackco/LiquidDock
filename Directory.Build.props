@@ -1,0 +1,7 @@
+<Project>
+  <!-- Keep build output out of OneDrive so it isn't synced. -->
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>$(USERPROFILE)\.liquid-dock\obj\</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(USERPROFILE)\.liquid-dock\bin\</BaseOutputPath>
+  </PropertyGroup>
+</Project>
