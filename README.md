@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/.NET-10-8B7CF6?labelColor=0d1117" alt=".NET 10" />
   <img src="https://img.shields.io/badge/Direct3D-11-8B7CF6?labelColor=0d1117" alt="Direct3D 11" />
   <img src="https://img.shields.io/badge/windows-11-8B7CF6?labelColor=0d1117" alt="Windows 11" />
+  <a href="https://github.com/beamhackco/LiquidDock/releases/latest"><img src="https://img.shields.io/github/v/release/beamhackco/LiquidDock?label=release&color=8B7CF6&labelColor=0d1117" alt="Latest release" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-8B7CF6?labelColor=0d1117" alt="MIT licence" /></a>
   <a href="https://github.com/beamhackco/LiquidDock/stargazers"><img src="https://img.shields.io/github/stars/beamhackco/LiquidDock?style=flat&label=stars&color=8B7CF6&labelColor=0d1117" alt="GitHub stars" /></a>
 </p>
@@ -19,7 +20,11 @@
 </p>
 
 <p align="center">
-  <b>Quick start:</b> <a href="#build">Build</a> · <a href="#use">How to use it</a> · <a href="#safety">Safety</a>
+  <a href="https://github.com/beamhackco/LiquidDock/releases/latest/download/LiquidDock.exe"><img src="https://img.shields.io/badge/Download_for_Windows_11-8B7CF6?style=for-the-badge" alt="Download for Windows 11" /></a>
+</p>
+
+<p align="center">
+  <b><a href="https://github.com/beamhackco/LiquidDock/releases/latest">Download Liquid Dock</a></b> · <a href="#use">How to use it</a> · <a href="#safety">Safety</a> · <a href="#build">Build</a>
 </p>
 
 <p align="center">
@@ -40,7 +45,9 @@ The right end of the dock has its own icons: a **control center** for Wi-Fi, Blu
 
 ## Use
 
-Run `LiquidDock.exe`. Opening it again while it runs shows its settings; so does right-clicking the empty glass and choosing **Dock settings**.
+Download `LiquidDock.exe` from the [latest release](https://github.com/beamhackco/LiquidDock/releases/latest), put it in its own folder and run it. Nothing else needs installing. The exe isn't code-signed yet, so if SmartScreen stops it, click **More info → Run anyway**. Switch on **Start when I sign in** in its settings to have it start with Windows.
+
+Opening it again while it runs shows its settings; so does right-clicking the empty glass and choosing **Dock settings**.
 
 | Option | What it does |
 |---|---|
